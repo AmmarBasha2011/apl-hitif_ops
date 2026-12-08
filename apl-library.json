@@ -1,0 +1,20 @@
+{
+  "name": "hitif_ops",
+  "package": "hitif-ops",
+  "version": "1.0.0",
+  "title": "مكتبة hitif_ops — مكتبة hitif_ops للغة APL للغة APL",
+  "description": "مكتبة hitif_ops للغة APL. كلمات عربية للغة APL تلف حزمة hitif_ops.",
+  "entry": "hitif_ops_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hitif-ops"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hitif_ops"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hitif_ops"
+}
