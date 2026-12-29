@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة hitif_ops للغة APL
 
 مكتبة hitif_ops للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `hitif_ops`.
